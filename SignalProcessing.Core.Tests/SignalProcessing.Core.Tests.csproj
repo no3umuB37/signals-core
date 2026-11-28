@@ -36,6 +36,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AssertSignal.cs" />
+    <Compile Include="MarkerDetectedEventArgsTests.cs" />
+    <Compile Include="SignalAnalysisResultTests.cs" />
+    <Compile Include="SignalMarkerTests.cs" />
     <Compile Include="SingleChannelSignalTests.cs" />
     <Compile Include="OfflineFilterTests.cs" />
     <Compile Include="SignalFileTests.cs" />
@@ -52,6 +55,7 @@
     <Compile Include="NoiseGeneratorTests.cs" />
     <Compile Include="AdditionalGeneratorTests.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ThresholdAnalyzerTests.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\SignalProcessing.Core\SignalProcessing.Core.csproj">
