@@ -45,6 +45,12 @@
     <Compile Include="ResamplerTests.cs" />
     <Compile Include="MedianFilterTests.cs" />
     <Compile Include="ExponentialSmoothingFilterTests.cs" />
+    <Compile Include="SamplingParametersTests.cs" />
+    <Compile Include="SignalGeneratorFactoryTests.cs" />
+    <Compile Include="SineGeneratorTests.cs" />
+    <Compile Include="LineGeneratorTests.cs" />
+    <Compile Include="NoiseGeneratorTests.cs" />
+    <Compile Include="AdditionalGeneratorTests.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

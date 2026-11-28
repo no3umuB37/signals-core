@@ -52,13 +52,25 @@
     <Compile Include="OutOfRangeEventArgs.cs" />
     <Compile Include="RangeAnnotation.cs" />
     <Compile Include="ThresholdCutter.cs" />
-    <Compile Include="Tools.cs" />
     <Compile Include="SignalOperations.cs" />
     <Compile Include="CircularBuffer.cs" />
     <Compile Include="Resampler.cs" />
     <Compile Include="OfflineMedianFilter.cs" />
     <Compile Include="OnlineMedianFilter.cs" />
     <Compile Include="ExponentialSmoothingFilter.cs" />
+    <Compile Include="SamplingParameters.cs" />
+    <Compile Include="ISignalGenerator.cs" />
+    <Compile Include="GeneratorParameters.cs" />
+    <Compile Include="SignalParameters.cs" />
+    <Compile Include="SignalType.cs" />
+    <Compile Include="SineGenerator.cs" />
+    <Compile Include="LineGenerator.cs" />
+    <Compile Include="NoiseGenerator.cs" />
+    <Compile Include="SquareGenerator.cs" />
+    <Compile Include="SawGenerator.cs" />
+    <Compile Include="TriangleGenerator.cs" />
+    <Compile Include="ConstantGenerator.cs" />
+    <Compile Include="SignalGeneratorFactory.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
