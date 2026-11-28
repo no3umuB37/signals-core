@@ -43,6 +43,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CrossingCounter.cs" />
+    <Compile Include="CrossingDirection.cs" />
+    <Compile Include="MarkerDetectedEventArgs.cs" />
+    <Compile Include="MarkerLog.cs" />
+    <Compile Include="SignalAnalysisResult.cs" />
+    <Compile Include="SignalMarker.cs" />
     <Compile Include="SingleChannelSignal.cs" />
     <Compile Include="SingleChannelSignalWriter.cs" />
     <Compile Include="SingleChannelSignalReader.cs" />
@@ -51,6 +57,7 @@
     <Compile Include="SingleChannelRangeAnalyzer.cs" />
     <Compile Include="OutOfRangeEventArgs.cs" />
     <Compile Include="RangeAnnotation.cs" />
+    <Compile Include="ThresholdAnalyzer.cs" />
     <Compile Include="ThresholdCutter.cs" />
     <Compile Include="SignalOperations.cs" />
     <Compile Include="CircularBuffer.cs" />
